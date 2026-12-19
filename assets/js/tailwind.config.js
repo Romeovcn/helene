@@ -18,8 +18,8 @@ tailwind.config = {
         mint: '#D4F0E7',
       },
       fontFamily: {
-        heading: ['Fraunces', 'Georgia', 'serif'],
-        script: ['Fraunces', 'Georgia', 'serif'],
+        heading: ['Newsreader', 'Georgia', 'serif'],
+        script: ['Newsreader', 'Georgia', 'serif'],
         body: ['Figtree', 'Helvetica Neue', 'sans-serif'],
       },
       borderRadius: {
