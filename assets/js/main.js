@@ -76,36 +76,6 @@ document.addEventListener('DOMContentLoaded', () => {
     revealElements.forEach(el => observer.observe(el));
   }
 
-  // --- Barre « Prendre rendez-vous » fixe sur mobile ---
-  const bookingLink = document.querySelector('a[href*="planity.com"]');
-  if (bookingLink) {
-    const bar = document.createElement('div');
-    bar.className = 'mobile-cta';
-    const cta = document.createElement('a');
-    cta.href = bookingLink.href;
-    cta.target = '_blank';
-    cta.rel = 'noopener';
-    cta.className = 'btn-primary';
-    cta.textContent = 'Prendre rendez-vous';
-    bar.appendChild(cta);
-    document.body.appendChild(bar);
-
-    const footer = document.querySelector('footer');
-    let footerVisible = false;
-    if (footer && 'IntersectionObserver' in window) {
-      new IntersectionObserver(([entry]) => {
-        footerVisible = entry.isIntersecting;
-        updateBar();
-      }).observe(footer);
-    }
-    function updateBar() {
-      const show = window.scrollY > window.innerHeight * 0.6 && !footerVisible;
-      bar.classList.toggle('show', show);
-    }
-    window.addEventListener('scroll', updateBar, { passive: true });
-    updateBar();
-  }
-
   // --- Current year in footer ---
   const yearEl = document.getElementById('current-year');
   if (yearEl) {
