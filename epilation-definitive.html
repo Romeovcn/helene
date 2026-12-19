@@ -15,11 +15,13 @@
   <meta property="og:url" content="https://www.helenerouas.com/epilation-definitive.html">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="Chez Hélène">
+  <meta property="og:image" content="https://www.helenerouas.com/assets/images/epilation-definitive/hero.jpg">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Épilation Laser Définitive | Chez Hélène">
   <meta name="twitter:description" content="Épilation laser définitive à Saint-Ouen. Résultats durables, tous types de peaux.">
+  <meta name="twitter:image" content="https://www.helenerouas.com/assets/images/epilation-definitive/hero.jpg">
 
   <!-- JSON-LD -->
   <script type="application/ld+json">
@@ -51,31 +53,8 @@
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            cream: '#FFF0F3',
-            beige: '#FADCE3',
-            warm: '#F2B5C5',
-            gold: '#D4608A',
-            'gold-dark': '#B94574',
-            dark: '#2A1A22',
-            'brand-text': '#3B2533',
-            'text-light': '#6E4D5E',
-            offwhite: '#FFF8F9',
-            rose: '#E87FA0',
-          },
-          fontFamily: {
-            heading: ['Cormorant Garamond', 'Georgia', 'serif'],
-            body: ['Lato', 'Helvetica Neue', 'sans-serif'],
-          },
-        },
-      },
-    }
-  </script>
-  <link rel="stylesheet" href="css/custom.css">
+  <script src="assets/js/tailwind.config.js"></script>
+  <link rel="stylesheet" href="assets/css/custom.css">
 </head>
 <body class="font-body text-brand-text bg-offwhite">
 
@@ -95,7 +74,7 @@
           <a href="/detatouage.html" class="nav-link text-white text-[0.8rem] font-heading font-medium">Détatouage</a>
           <a href="/cils.html" class="nav-link text-white text-[0.8rem] font-heading font-medium">Cils</a>
           <a href="/hollywood-peel.html" class="nav-link text-white text-[0.8rem] font-heading font-medium">Hollywood peel</a>
-          <a href="contact.html" class="nav-link text-white text-[0.8rem] font-heading font-medium">Infos & contact</a>
+          <a href="/contact.html" class="nav-link text-white text-[0.8rem] font-heading font-medium">Infos & contact</a>
         </nav>
         <button id="menu-btn" class="xl:hidden text-white p-2" aria-label="Ouvrir le menu">
           <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -121,15 +100,15 @@
         </button>
       </div>
       <nav class="flex flex-col gap-1 p-6 flex-1 overflow-y-auto" aria-label="Menu mobile">
-        <a href="/" class="py-3 px-4 text-brand-text text-lg font-heading tracking-wide hover:text-gold transition-colors rounded-lg hover:bg-cream">Accueil</a>
-        <a href="/epilation-definitive.html" class="py-3 px-4 text-brand-text text-lg font-heading tracking-wide hover:text-gold transition-colors rounded-lg hover:bg-cream">Épilation définitive</a>
-        <a href="/epilation.html" class="py-3 px-4 text-brand-text text-lg font-heading tracking-wide hover:text-gold transition-colors rounded-lg hover:bg-cream">Épilation</a>
-        <a href="/soins-visage.html" class="py-3 px-4 text-brand-text text-lg font-heading tracking-wide hover:text-gold transition-colors rounded-lg hover:bg-cream">Soins visage</a>
-        <a href="/soins-corps.html" class="py-3 px-4 text-brand-text text-lg font-heading tracking-wide hover:text-gold transition-colors rounded-lg hover:bg-cream">Soins corps</a>
-        <a href="/detatouage.html" class="py-3 px-4 text-brand-text text-lg font-heading tracking-wide hover:text-gold transition-colors rounded-lg hover:bg-cream">Détatouage</a>
-        <a href="/cils.html" class="py-3 px-4 text-brand-text text-lg font-heading tracking-wide hover:text-gold transition-colors rounded-lg hover:bg-cream">Cils</a>
-        <a href="/hollywood-peel.html" class="py-3 px-4 text-brand-text text-lg font-heading tracking-wide hover:text-gold transition-colors rounded-lg hover:bg-cream">Hollywood peel</a>
-        <a href="contact.html" class="py-3 px-4 text-brand-text text-lg font-heading tracking-wide hover:text-gold transition-colors rounded-lg hover:bg-cream">Infos & contact</a>
+        <a href="/" class="py-3 px-4 text-brand-text text-lg font-heading tracking-wide hover:text-pink transition-colors rounded-lg hover:bg-cream">Accueil</a>
+        <a href="/epilation-definitive.html" class="py-3 px-4 text-brand-text text-lg font-heading tracking-wide hover:text-pink transition-colors rounded-lg hover:bg-cream">Épilation définitive</a>
+        <a href="/epilation.html" class="py-3 px-4 text-brand-text text-lg font-heading tracking-wide hover:text-pink transition-colors rounded-lg hover:bg-cream">Épilation</a>
+        <a href="/soins-visage.html" class="py-3 px-4 text-brand-text text-lg font-heading tracking-wide hover:text-pink transition-colors rounded-lg hover:bg-cream">Soins visage</a>
+        <a href="/soins-corps.html" class="py-3 px-4 text-brand-text text-lg font-heading tracking-wide hover:text-pink transition-colors rounded-lg hover:bg-cream">Soins corps</a>
+        <a href="/detatouage.html" class="py-3 px-4 text-brand-text text-lg font-heading tracking-wide hover:text-pink transition-colors rounded-lg hover:bg-cream">Détatouage</a>
+        <a href="/cils.html" class="py-3 px-4 text-brand-text text-lg font-heading tracking-wide hover:text-pink transition-colors rounded-lg hover:bg-cream">Cils</a>
+        <a href="/hollywood-peel.html" class="py-3 px-4 text-brand-text text-lg font-heading tracking-wide hover:text-pink transition-colors rounded-lg hover:bg-cream">Hollywood peel</a>
+        <a href="/contact.html" class="py-3 px-4 text-brand-text text-lg font-heading tracking-wide hover:text-pink transition-colors rounded-lg hover:bg-cream">Infos & contact</a>
       </nav>
       <div class="p-6 border-t border-beige">
         <a href="https://www.planity.com/helene-rouas-93400-saint-ouen-sur-seine" target="_blank" rel="noopener" class="btn-primary block text-center px-6 py-3 rounded-full text-sm">Prendre rendez-vous</a>
@@ -141,19 +120,21 @@
   <main>
     <!-- ===== PAGE HEADER ===== -->
     <section class="page-hero relative min-h-screen flex items-center justify-center overflow-hidden">
-      <div class="absolute inset-0 placeholder-img" aria-hidden="true"></div>
+      <picture class="absolute inset-0" aria-hidden="true">
+        <source media="(max-width: 767px)" srcset="assets/images/epilation-definitive/hero-mobile.jpg">
+        <img src="assets/images/epilation-definitive/hero.jpg" alt="" width="2160" height="1215" class="w-full h-full object-cover" fetchpriority="high">
+      </picture>
       <div class="hero-overlay absolute inset-0"></div>
       <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 text-center text-white">
         <!-- Laser icon -->
         <div class="w-16 h-16 mx-auto mb-6 rounded-full bg-white/15 backdrop-blur-sm flex items-center justify-center">
-          <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+          <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M8 3h8v4.5A2.5 2.5 0 0113.5 10h-3A2.5 2.5 0 018 7.5z"/><path d="M12 12.5v3.5M8.7 12l-1.4 3.2M15.3 12l1.4 3.2"/><path d="M3 20c3-1.2 6-1.2 9 0s6 1.2 9 0"/>
           </svg>
         </div>
         <h1 class="font-heading text-4xl sm:text-5xl md:text-6xl font-light text-white mb-6">
           Épilations laser définitives
         </h1>
-        <div class="divider mb-6"></div>
         <p class="text-white/85 text-base sm:text-lg max-w-2xl mx-auto">
           Une technologie laser de pointe, efficace sur tous les types de peaux et de poils, pour des résultats durables.
         </p>
@@ -173,7 +154,6 @@
           <h2 class="font-heading text-3xl sm:text-4xl font-light text-dark mb-8">
             Comment et pour qui ?
           </h2>
-          <div class="divider !mx-0 mb-8"></div>
 
           <div class="prose-custom space-y-5 text-text-light text-base leading-relaxed">
             <p>
@@ -186,12 +166,8 @@
 
           <!-- Images placeholder -->
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 my-10">
-            <div class="placeholder-img aspect-[4/3] rounded-2xl">
-              <span class="text-warm/60 text-xs tracking-widest uppercase">Photo traitement 1</span>
-            </div>
-            <div class="placeholder-img aspect-[4/3] rounded-2xl">
-              <span class="text-warm/60 text-xs tracking-widest uppercase">Photo traitement 2</span>
-            </div>
+            <img src="assets/images/epilation-definitive/traitement-1.jpg" alt="Séance d'épilation laser des jambes à l'institut" width="1200" height="900" class="w-full aspect-[4/3] object-cover rounded-2xl" loading="lazy" decoding="async">
+            <img src="assets/images/epilation-definitive/traitement-2.jpg" alt="Épilation définitive au laser sur la jambe" width="1200" height="900" class="w-full aspect-[4/3] object-cover rounded-2xl" loading="lazy" decoding="async">
           </div>
 
           <div class="space-y-5 text-text-light text-base leading-relaxed">
@@ -210,7 +186,6 @@
           <h2 class="font-heading text-3xl sm:text-4xl font-light text-dark mb-8 text-center">
             Forfaits
           </h2>
-          <div class="divider mb-8"></div>
 
           <p class="text-text-light text-base leading-relaxed text-center mb-10 max-w-2xl mx-auto">
             Vous souhaitez bénéficier des meilleurs tarifs d'épilation laser et profiter des offres proposées en ce moment à l'institut ?
@@ -220,7 +195,7 @@
             <!-- Forfait 1 -->
             <div class="bg-offwhite rounded-2xl p-6 text-center shadow-sm">
               <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-white/15 backdrop-blur-sm flex items-center justify-center">
-                <span class="font-heading text-xl text-gold font-semibold">5+1</span>
+                <span class="font-heading text-xl text-pink font-semibold">5+1</span>
               </div>
               <h3 class="font-heading text-xl text-dark mb-2">Forfait 5 séances</h3>
               <p class="text-text-light text-sm">5 séances achetées = 1 offerte</p>
@@ -228,7 +203,7 @@
             <!-- Forfait 2 -->
             <div class="bg-offwhite rounded-2xl p-6 text-center shadow-sm">
               <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-white/15 backdrop-blur-sm flex items-center justify-center">
-                <span class="font-heading text-xl text-gold font-semibold">x3</span>
+                <span class="font-heading text-xl text-pink font-semibold">x3</span>
               </div>
               <h3 class="font-heading text-xl text-dark mb-2">Pack 3 séances</h3>
               <p class="text-text-light text-sm">Tarifs préférentiels sur le pack de 3 séances</p>
@@ -236,16 +211,16 @@
             <!-- Forfait 3 -->
             <div class="bg-offwhite rounded-2xl p-6 text-center shadow-sm">
               <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-white/15 backdrop-blur-sm flex items-center justify-center">
-                <span class="font-heading text-xl text-gold font-semibold">7+</span>
+                <span class="font-heading text-xl text-pink font-semibold">7+</span>
               </div>
               <h3 class="font-heading text-xl text-dark mb-2">Sur mesure</h3>
               <p class="text-text-light text-sm">7 séances et + : remise de 20%</p>
             </div>
           </div>
 
-          <div class="bg-gold/10 rounded-2xl p-6 text-center">
+          <div class="bg-pink/10 rounded-2xl p-6 text-center">
             <p class="text-brand-text text-sm">
-              Offre de parrainage permanente : <strong class="text-gold">-10%</strong> pour le parrain ou la marraine, et <strong class="text-gold">-10%</strong> sur certaines zones du corps / du visage.
+              Offre de parrainage permanente : <strong class="text-pink">-10%</strong> pour le parrain ou la marraine, et <strong class="text-pink">-10%</strong> sur certaines zones du corps / du visage.
             </p>
           </div>
         </div>
@@ -259,30 +234,29 @@
           <h2 class="font-heading text-3xl sm:text-4xl font-light text-dark mb-10 text-center">
             Tarifs à la carte pour les femmes
           </h2>
-          <div class="divider mb-10"></div>
 
           <!-- Visage -->
           <div class="mb-8">
             <div class="space-y-0">
               <div class="flex justify-between items-baseline py-3 border-b border-beige">
                 <span class="text-brand-text text-sm sm:text-base">Lèvres supérieures</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">35€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">35€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige">
                 <span class="text-brand-text text-sm sm:text-base">Inter sourcilière</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">25€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">25€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige">
                 <span class="text-brand-text text-sm sm:text-base">Menton</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">50€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">50€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige">
                 <span class="text-brand-text text-sm sm:text-base">Favoris</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">50€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">50€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige">
                 <span class="text-brand-text text-sm sm:text-base">Visage complet</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">90€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">90€</span>
               </div>
             </div>
           </div>
@@ -292,27 +266,27 @@
             <div class="space-y-0">
               <div class="flex justify-between items-baseline py-3 border-b border-beige">
                 <span class="text-brand-text text-sm sm:text-base">Maillot hot</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">40€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">40€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige">
                 <span class="text-brand-text text-sm sm:text-base">Maillot brésilien</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">70€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">70€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige">
                 <span class="text-brand-text text-sm sm:text-base">Aisselles</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">40€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">40€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige">
                 <span class="text-brand-text text-sm sm:text-base">Demi-jambes (avec genoux/pieds)</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">125€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">125€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige">
                 <span class="text-brand-text text-sm sm:text-base">Jambes</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">90€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">90€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige">
                 <span class="text-brand-text text-sm sm:text-base">Bras/avant-bras/main</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">80€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">80€</span>
               </div>
             </div>
           </div>
@@ -322,43 +296,43 @@
             <div class="space-y-0">
               <div class="flex justify-between items-baseline py-3 border-b border-beige">
                 <span class="text-brand-text text-sm sm:text-base">Nuque</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">70€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">70€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige">
                 <span class="text-brand-text text-sm sm:text-base">Bas du dos</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">50€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">50€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige">
                 <span class="text-brand-text text-sm sm:text-base">Dos entier</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">90€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">90€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige">
                 <span class="text-brand-text text-sm sm:text-base">Ventre abdomen (1 trait/zone)</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">50€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">50€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige">
                 <span class="text-brand-text text-sm sm:text-base">Ventre abdomen/flancs (full zone)</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">90€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">90€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige">
                 <span class="text-brand-text text-sm sm:text-base">Aréoles mammaires (SB et US)</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">70€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">70€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige">
                 <span class="text-brand-text text-sm sm:text-base">Fesses / raie fessière</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">70€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">70€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige">
                 <span class="text-brand-text text-sm sm:text-base">Cuisses</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">100€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">100€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige">
                 <span class="text-brand-text text-sm sm:text-base">Ligne blanche ou entre-cuisses</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">60€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">60€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige">
                 <span class="text-brand-text text-sm sm:text-base">Jambes complètes</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">230€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">230€</span>
               </div>
             </div>
           </div>
@@ -373,42 +347,41 @@
           <h2 class="font-heading text-3xl sm:text-4xl font-light text-dark mb-10 text-center">
             Tarifs à la carte pour les hommes
           </h2>
-          <div class="divider mb-10"></div>
 
           <!-- Visage / tête -->
           <div class="mb-8">
             <div class="space-y-0">
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Épaules</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">60€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">60€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Lèvres / moustache</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">30€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">30€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Nuque</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">40€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">40€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Nez</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">40€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">40€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Sourcils</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">40€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">40€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Inter sourcilière</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">19€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">19€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Oreilles (par oreille)</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">19€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">19€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Oreilles contour oreilles</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">40€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">40€</span>
               </div>
             </div>
           </div>
@@ -418,51 +391,51 @@
             <div class="space-y-0">
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Joues</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">30€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">30€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Cou (devant)</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">60€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">60€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Torse</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">90€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">90€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Buste</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">90€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">90€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Maillot hot</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">70€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">70€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Maillot 180</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">90€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">90€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Intérieur cuisses/fessier</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">125€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">125€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Haut du dos</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">50€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">50€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Dos complet</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">90€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">90€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Mains/doigts (MAINS et US)</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">40€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">40€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Fessière (haut)</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">90€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">90€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Bras et avant-bras</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">90€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">90€</span>
               </div>
             </div>
           </div>
@@ -472,15 +445,15 @@
             <div class="space-y-0">
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Demi-jambes (jambes et pieds)</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">140€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">140€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Jambes complètes (MCS/YS et US)</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">230€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">230€</span>
               </div>
               <div class="flex justify-between items-baseline py-3 border-b border-beige/70">
                 <span class="text-brand-text text-sm sm:text-base">Pieds</span>
-                <span class="text-gold font-semibold text-sm sm:text-base ml-4 shrink-0">50€</span>
+                <span class="text-pink font-semibold text-sm sm:text-base ml-4 shrink-0">50€</span>
               </div>
             </div>
           </div>
@@ -498,11 +471,8 @@
           La première consultation est offerte. Prenez rendez-vous pour un bilan personnalisé.
         </p>
         <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <a href="https://www.planity.com/helene-rouas-93400-saint-ouen-sur-seine" target="_blank" rel="noopener" class="btn-primary inline-block px-12 py-4 rounded-full text-sm tracking-widest uppercase font-light">
+          <a href="https://www.planity.com/helene-rouas-93400-saint-ouen-sur-seine" target="_blank" rel="noopener" class="btn-primary inline-block px-12 py-4 rounded-full text-sm">
             Prendre rendez-vous
-          </a>
-          <a href="tel:+33620355745" class="btn-outline inline-block px-12 py-4 rounded-full text-sm tracking-widest uppercase font-light">
-            06 20 35 57 45
           </a>
         </div>
       </div>
@@ -514,38 +484,38 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8">
         <div>
-          <span class="font-heading text-2xl text-white font-semibold tracking-wide">Chez Hélène</span>
+          <span class="font-script text-3xl text-white">Chez Hélène</span>
           <p class="text-sm mt-4 leading-relaxed text-white/60">
             Institut de beauté privé à Saint-Ouen. Soins personnalisés du visage et du corps par une esthéticienne diplômée.
           </p>
         </div>
         <div>
           <h3 class="font-heading text-lg text-white mb-4 tracking-wide">Navigation</h3>
-          <ul class="space-y-2 text-sm">
-            <li><a href="/" class="hover:text-gold transition-colors">Accueil</a></li>
-            <li><a href="/epilation-definitive.html" class="hover:text-gold transition-colors">Épilation définitive</a></li>
-            <li><a href="/epilation.html" class="hover:text-gold transition-colors">Épilation</a></li>
-            <li><a href="/soins-visage.html" class="hover:text-gold transition-colors">Soins visage</a></li>
-            <li><a href="/soins-corps.html" class="hover:text-gold transition-colors">Soins corps</a></li>
-            <li><a href="/detatouage.html" class="hover:text-gold transition-colors">Détatouage</a></li>
-            <li><a href="/cils.html" class="hover:text-gold transition-colors">Cils</a></li>
-            <li><a href="/hollywood-peel.html" class="hover:text-gold transition-colors">Hollywood peel</a></li>
-            <li><a href="contact.html" class="hover:text-gold transition-colors">Infos & contact</a></li>
+          <ul class="grid grid-cols-2 gap-x-6 gap-y-2 md:grid-cols-1 text-sm">
+            <li><a href="/" class="hover:text-pink transition-colors">Accueil</a></li>
+            <li><a href="/epilation-definitive.html" class="hover:text-pink transition-colors">Épilation définitive</a></li>
+            <li><a href="/epilation.html" class="hover:text-pink transition-colors">Épilation</a></li>
+            <li><a href="/soins-visage.html" class="hover:text-pink transition-colors">Soins visage</a></li>
+            <li><a href="/soins-corps.html" class="hover:text-pink transition-colors">Soins corps</a></li>
+            <li><a href="/detatouage.html" class="hover:text-pink transition-colors">Détatouage</a></li>
+            <li><a href="/cils.html" class="hover:text-pink transition-colors">Cils</a></li>
+            <li><a href="/hollywood-peel.html" class="hover:text-pink transition-colors">Hollywood peel</a></li>
+            <li><a href="/contact.html" class="hover:text-pink transition-colors">Infos & contact</a></li>
           </ul>
         </div>
         <div>
           <h3 class="font-heading text-lg text-white mb-4 tracking-wide">Contact</h3>
           <ul class="space-y-3 text-sm">
             <li class="flex items-center gap-3">
-              <svg class="w-4 h-4 text-gold shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-              <a href="tel:+33620355745" class="hover:text-gold transition-colors">06 20 35 57 45</a>
+              <svg class="w-4 h-4 text-pink shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              <a href="tel:+33620355745" class="hover:text-pink transition-colors">06 20 35 57 45</a>
             </li>
             <li class="flex items-center gap-3">
-              <svg class="w-4 h-4 text-gold shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-              <a href="mailto:contact@helenerouas.com" class="hover:text-gold transition-colors">contact@helenerouas.com</a>
+              <svg class="w-4 h-4 text-pink shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              <a href="mailto:contact@helenerouas.com" class="hover:text-pink transition-colors">contact@helenerouas.com</a>
             </li>
             <li class="flex items-start gap-3">
-              <svg class="w-4 h-4 text-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <svg class="w-4 h-4 text-pink shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
               <span>Cabinet privé à Saint-Ouen<br><span class="text-white/40 text-xs">Adresse sur rendez-vous</span></span>
             </li>
           </ul>
@@ -558,6 +528,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
