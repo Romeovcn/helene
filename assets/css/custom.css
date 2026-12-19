@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300;1,9..40,400&family=Quicksand:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@1,400;1,500;1,600;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Figtree:ital,wght@0,300..700;1,300..700&display=swap');
 
 :root {
   --color-cream: #FFF5F6;
@@ -12,10 +12,10 @@
   --color-white: #FFFAF9;
   --color-rose: #F19DB5;
   --color-lavender: #EDD5F5;
-  --color-peach: '#FFD5C8';
-  --font-heading: 'Quicksand', 'Nunito', sans-serif;
-  --font-script: 'Playfair Display', 'Georgia', serif;
-  --font-body: 'DM Sans', 'Helvetica Neue', sans-serif;
+  --color-peach: #FFD5C8;
+  --font-heading: 'Fraunces', 'Georgia', serif;
+  --font-script: 'Fraunces', 'Georgia', serif;
+  --font-body: 'Figtree', 'Helvetica Neue', sans-serif;
 }
 
 html {
@@ -51,11 +51,22 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /* Navigation */
-.nav-scrolled {
+/* État transparent explicite : chaque propriété a une valeur de départ, donc le passage
+   transparent <-> opaque se fait en fondu dans les deux sens (sans ligne qui traîne) */
+#main-nav {
+  background-color: rgba(255, 250, 249, 0);
+  border-bottom: 1px solid rgba(232, 114, 154, 0);
+  box-shadow: 0 2px 24px rgba(232, 114, 154, 0);
+  -webkit-backdrop-filter: blur(0);
+  backdrop-filter: blur(0);
+}
+
+#main-nav.nav-scrolled {
   background-color: rgba(255, 250, 249, 0.95) !important;
+  border-bottom-color: rgba(232, 114, 154, 0.12);
   box-shadow: 0 2px 24px rgba(232, 114, 154, 0.1);
+  -webkit-backdrop-filter: blur(14px);
   backdrop-filter: blur(14px);
-  border-bottom: 1px solid rgba(232, 114, 154, 0.12);
 }
 
 .nav-scrolled .nav-link {
@@ -70,12 +81,12 @@ h1, h2, h3, h4, h5, h6 {
 #main-nav .nav-link,
 #main-nav .nav-logo,
 #mobile-menu nav a {
-  font-family: 'Quicksand', 'Nunito', sans-serif !important;
+  font-family: var(--font-body) !important;
 }
 
 #main-nav .font-script,
 #mobile-menu .font-script {
-  font-family: 'Playfair Display', 'Georgia', serif !important;
+  font-family: var(--font-script) !important;
   font-style: italic;
   font-weight: 500;
 }
@@ -92,7 +103,7 @@ h1, h2, h3, h4, h5, h6 {
   left: 50%;
   width: 0;
   height: 2px;
-  background-color: var(--color-pink);
+  background-color: currentColor;
   border-radius: 1px;
   transition: width 0.3s ease, left 0.3s ease;
 }
@@ -102,18 +113,18 @@ h1, h2, h3, h4, h5, h6 {
   left: 0;
 }
 
-.nav-link:hover {
-  color: var(--color-pink) !important;
-}
 
 /* Mobile menu */
 .mobile-menu {
   transform: translateX(100%);
-  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  visibility: hidden; /* fermé : ni ombre sur le bord de l'écran, ni liens atteignables au clavier */
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), visibility 0s linear 0.4s;
 }
 
 .mobile-menu.open {
   transform: translateX(0);
+  visibility: visible;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), visibility 0s;
 }
 
 .mobile-overlay {
@@ -139,47 +150,52 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /* CTA button */
+/* Boutons : sobres, le rose reste réservé aux accents */
 .btn-primary {
-  background-color: var(--color-pink);
+  background-color: var(--color-dark);
   color: #fff;
-  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid var(--color-dark);
+  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
   font-family: var(--font-heading);
-  font-weight: 600;
+  font-weight: 500;
+  letter-spacing: 0.02em;
 }
-
 .btn-primary:hover {
-  background-color: var(--color-pink-dark);
-  transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(232, 114, 154, 0.3);
+  background-color: var(--color-text);
+  border-color: var(--color-text);
 }
-
 .btn-outline {
-  border: 2px solid var(--color-pink);
-  color: var(--color-pink);
-  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+  border: 1px solid rgba(74, 53, 64, 0.35);
+  color: var(--color-dark);
+  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
   font-family: var(--font-heading);
-  font-weight: 600;
+  font-weight: 500;
+  letter-spacing: 0.02em;
 }
-
 .btn-outline:hover {
-  background-color: var(--color-pink);
+  border-color: var(--color-dark);
+  background-color: var(--color-dark);
   color: #fff;
-  transform: translateY(-2px);
 }
-
-/* Soft/cosy button variant */
 .btn-soft {
-  background-color: var(--color-beige);
-  color: var(--color-pink-dark);
-  transition: background-color 0.3s ease, transform 0.3s ease;
+  color: var(--color-text);
+  transition: color 0.25s ease;
   font-family: var(--font-heading);
-  font-weight: 600;
+  font-weight: 500;
+}
+.btn-soft:hover {
+  color: var(--color-pink-dark);
 }
 
-.btn-soft:hover {
-  background-color: var(--color-warm);
-  color: #fff;
-  transform: translateY(-2px);
+/* Sur une photo (hero) : bouton principal blanc, secondaire en contour blanc */
+.hero-overlay ~ * .btn-primary {
+  background-color: #fff;
+  border-color: #fff;
+  color: var(--color-dark);
+}
+.hero-overlay ~ * .btn-primary:hover {
+  background-color: rgba(255, 255, 255, 0.85);
+  border-color: rgba(255, 255, 255, 0.85);
 }
 
 /* Scroll reveal animations */
@@ -200,23 +216,6 @@ h1, h2, h3, h4, h5, h6 {
 .reveal-delay-4 { transition-delay: 0.4s; }
 .reveal-delay-5 { transition-delay: 0.5s; }
 .reveal-delay-6 { transition-delay: 0.6s; }
-
-/* Divider — playful heart */
-.divider {
-  width: auto;
-  height: auto;
-  background: none;
-  margin: 0 auto;
-  text-align: center;
-  line-height: 1;
-}
-
-.divider::before {
-  content: '♥';
-  color: var(--color-pink);
-  font-size: 0.85rem;
-  letter-spacing: 0.5em;
-}
 
 .divider-dots {
   text-align: center;
@@ -301,4 +300,51 @@ section[id] {
 ::selection {
   background-color: rgba(232, 114, 154, 0.2);
   color: var(--color-dark);
+}
+
+/* Focus clavier visible sur tous les éléments interactifs */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--color-pink);
+  outline-offset: 3px;
+}
+
+/* Le cœur suit l'alignement du titre quand celui-ci est aligné à gauche */
+
+/* Barre « Prendre rendez-vous » fixe en bas d'écran, sur mobile uniquement */
+.mobile-cta {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 40;
+  padding: 12px max(16px, env(safe-area-inset-right, 0px)) calc(12px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+  background-color: rgba(255, 250, 249, 0.95);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(232, 114, 154, 0.12);
+  transform: translateY(110%);
+  visibility: hidden;
+  transition: transform 0.35s ease, visibility 0s linear 0.35s;
+}
+.mobile-cta.show {
+  transform: translateY(0);
+  visibility: visible;
+  transition: transform 0.35s ease, visibility 0s;
+}
+.mobile-cta a {
+  display: block;
+  text-align: center;
+  padding: 14px 24px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+}
+@media (min-width: 768px) {
+  .mobile-cta { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mobile-cta { transition: none; }
 }
